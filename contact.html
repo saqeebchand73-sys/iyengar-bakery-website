@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact | Iyengar Bakery</title><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html">Iyengar Bakery</a><nav>
+<a href="index.html" >Home</a><a href="about.html" >About</a><a href="menu.html" >Menu</a><a href="contact.html" class="active">Contact</a></nav></div></header>
+<main><h2>Contact and orders</h2><p>Visit us, call, or send an order enquiry and we will reply the same day.</p>
+<p>Main Road, Basavanagudi, Bengaluru (placeholder address)<br>+91 98765 43210 (placeholder)<br>hello@iyengarbakery.example</p>
+<form id="enq"><label for="n">Name</label><input id="n" required><label for="p">Phone</label><input id="p" type="tel" pattern="[0-9+ ]{10,14}" required>
+<label for="t">I want to enquire about</label><select id="t"><option>Birthday cake</option><option>Snack boxes for a function</option><option>Daily items</option><option>Other</option></select>
+<label for="m">Message</label><textarea id="m" rows="4"></textarea><button class="btn" type="submit">Send enquiry</button><div id="msg"></div></form>
+<p class="note">Demo form: it validates and shows a confirmation but does not send data anywhere.</p></main>
+<footer>Iyengar Bakery, Bengaluru &middot; Fresh daily since 1987 &middot; Student project site (draft)</footer><script src="script.js"></script></body></html>
